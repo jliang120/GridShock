@@ -1,0 +1,9 @@
+# Runtime dependencies (dashboard + data pipeline). Versions verified with Python 3.13.
+numpy==2.5.5
+pandas==3.1.2
+plotly==7.2.0
+streamlit==1.68.0
+scikit-learn==1.9.1
+requests==2.34.2
+openpyxl==3.1.5        # reads ERCOT historical .xlsx archives (fetch_data.py)
+python-dotenv==1.2.4   # loads EIA_API_KEY from .env (fetch_data.py)
